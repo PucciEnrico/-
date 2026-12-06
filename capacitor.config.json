@@ -1,0 +1,8 @@
+{
+  "appId": "ua.maggi.plus",
+  "appName": "Маггі Плюс",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
